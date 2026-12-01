@@ -7,13 +7,17 @@ Deutsch & Englisch · funktioniert offline · für mehrere Personen
 
 **[pokekiste.app](https://pokekiste.app/)** · [Dev-Version](https://pokekiste.app/dev/)
 
-[![Tests](https://github.com/KingBob4Real/pokemon-sammlung/actions/workflows/test.yml/badge.svg)](https://github.com/KingBob4Real/pokemon-sammlung/actions/workflows/test.yml)
-[![Frontend](https://github.com/KingBob4Real/pokemon-sammlung/actions/workflows/pages.yml/badge.svg)](https://github.com/KingBob4Real/pokemon-sammlung/actions/workflows/pages.yml)
-[![Backend](https://github.com/KingBob4Real/pokemon-sammlung/actions/workflows/backend.yml/badge.svg)](https://github.com/KingBob4Real/pokemon-sammlung/actions/workflows/backend.yml)
+[![Tests](https://github.com/LNehrkorn/pokemon-sammlung/actions/workflows/test.yml/badge.svg)](https://github.com/LNehrkorn/pokemon-sammlung/actions/workflows/test.yml)
+[![Frontend](https://github.com/LNehrkorn/pokemon-sammlung/actions/workflows/pages.yml/badge.svg)](https://github.com/LNehrkorn/pokemon-sammlung/actions/workflows/pages.yml)
+[![Backend](https://github.com/LNehrkorn/pokemon-sammlung/actions/workflows/backend.yml/badge.svg)](https://github.com/LNehrkorn/pokemon-sammlung/actions/workflows/backend.yml)
 
 </div>
 
 Web-App ohne Build-Schritt auf GitHub Pages, dazu ein kleines Cloudflare-Backend (Worker + D1-Datenbank + Workers AI), das die Sammlungen zwischen Geräten abgleicht. Kartendaten, Bilder und Preise kommen von [TCGdex](https://tcgdex.dev) und aus Cardmarkets öffentlicher Preisliste. Recherche und Messwerte hinter den Entscheidungen: [docs/NOTIZEN.md](docs/NOTIZEN.md).
+
+**Technik:** JavaScript (ES-Module, ohne Build-Schritt) · Progressive Web App mit Service Worker · Cloudflare Workers · D1 (SQLite) mit versionierten SQL-Migrationen · Workers AI für den Kartenscan · Tests mit Node · GitHub Actions
+
+**So entstanden:** agentisch mit Claude Code. Größere Funktionen beginnen als Spezifikation in Markdown, zum Beispiel [docs/PROMPT-kartenscanner.md](docs/PROMPT-kartenscanner.md) und [docs/PROMPT-scanner-ausbau.md](docs/PROMPT-scanner-ausbau.md). Abgesichert wird über Tests und GitHub Actions, neue Versionen laufen erst in der Dev-Version und dann live.
 
 ## Inhalt
 
